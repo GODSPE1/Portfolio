@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godspower Nwankwo | Python Backend Engineer</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="portfolio.js" defer></script>
+</head>
+<body>
+    <!-- NAVBAR -->
+  <header class="navbar" style="width:100%;">
+    <div class="container" style="max-width:none; width:100%; margin:0; padding:0 2rem; display:flex; align-items:center; justify-content:space-between;">
+      <h1 class="logo" style="margin:0;">Godspower Nwankwo</h1>
+      <nav style="display:flex; align-items:center; gap:1.5rem;">
+        <a href="#hero">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" aria-label="Toggle Dark Mode" style="background:none; border:none; color:white; font-size:1.2rem; cursor:pointer;"><i class="fas fa-moon"></i></button>
+      </nav>
+    </div>
+  </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero reveal">
+        <div class="container">
+            <h1>Godspower Nwankwo (Backend Software Engineer)</h1>
+            <p>With 2 years of experience in backend development, I specialize in building scalable and efficient server-side applications. My passion lies in creating robust systems that can handle complex business logic while maintaining high performance and reliability.
+
+I thrive in collaborative environments and enjoy solving challenging problems. My experience with various databases and system architectures allows me to choose the right tools for each unique project requirement.</p>
+            <!-- <div class="hero-links">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="https://github.com/godspe1" class="btn btn-secondary" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/godspowernwankwo" class="btn btn-secondary" target="_blank">LinkedIn</a>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about reveal">
+        <div class="container">
+            <h2>ABOUT ME</h2>
+            <div class="about-content">
+                <p>I'm a backend software engineer specializing in Python-based web applications and REST APIs. I focus on building secure, maintainable systems with clean architecture and proper authentication flows.</p>
+                
+                <p>I've worked on both collaborative open-source projects and private client applications, handling everything from API design to database modeling to deployment. I'm passionate about writing clean, testable code and solving real-world problems through backend development.</p>
+                
+                <p><strong>Currently working with:</strong> Flask, Django, PostgreSQL, JWT authentication, and RESTful API design.</p>
+            </div>
+        </div>
+    </section>                        <li>R</li>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects reveal">
+        <div class="container">
+            <h2>PROJECTS</h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1: E-commerce API -->
+                <div class="project-card">
+                    <div class="project-image">🛒</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">E-commerce Backend API</h3>
+                            <span class="project-badge">Public</span>
+                        </div>
+                        
+                        <p class="project-description">A RESTful e-commerce backend API with JWT authentication, role-based authorization, product management, and order workflows. Built with security and scalability in mind.</p>
+                        
+                        <div class="project-role">
+                            <h4>My Role:</h4>
+                            <ul>
+                                <li>Designed RESTful API architecture</li>
+                                <li>Implemented JWT-based authentication and authorization</li>
+                                <li>Created secure endpoints for products, orders, and user management</li>
+                                <li>Structured database models with proper relationships</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">JWT</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">SQLAlchemy</span>
+                            <span class="tech-badge">REST API</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/GODSPE1/GADGETGO" class="project-link">View Code</a>
+                            <a href="#" class="project-link">Live API</a>
+                            <a href="#" class="project-link">API Docs</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Single-Vendor Ecommerce -->
+                <div class="project-card">
+                    <div class="project-image">🏪</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Single-Vendor E-commerce System</h3>
+                            <span class="project-badge private">Client Project</span>
+                        </div>
+                        
+                        <p class="project-description">Developed a complete single-vendor e-commerce backend handling authentication, product management, inventory tracking, and order processing for a client.</p>
+                        
+                        <div class="project-role">
+                            <h4>My Role:</h4>
+                            <ul>
+                                <li>Architected the backend API structure</li>
+                                <li>Implemented business logic for order lifecycle</li>
+                                <li>Designed database schema for products, orders, and users</li>
+                                <li>Integrated payment flow</li>
+                                <li>Deployed to production environment</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">SQLAlchemy</span>
+                            <span class="tech-badge">JWT</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <span class="project-link disabled">🔒 Private Repository</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Community Blog -->
+                <div class="project-card">
+                    <div class="project-image">✍️</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Community Blog Platform</h3>
+                            <span class="project-badge">Collaborative</span>
+                        </div>
+                        
+                        <p class="project-description">A collaborative blog platform where multiple developers contributed to building a content management system with user authentication, post creation, and community interaction features.</p>
+                        
+                        <div class="project-role">
+                            <h4>My Role:</h4>
+                            <ul>
+                                <li>Implemented authentication system</li>
+                                <li>Developed blog post CRUD operations</li>
+                                <li>Contributed to API endpoint design</li>
+                                <li>Collaborated using Git workflow (PRs, code reviews)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">HTML/CSS</span>
+                            <span class="tech-badge">Git</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/Kook16/Community_Blog" class="project-link">View Code</a>
+                            <!-- <a href="#" class="project-link">Live Demo</a> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Journal System -->
+                <div class="project-card">
+                    <div class="project-image">📔</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Journal System</h3>
+                            <span class="project-badge private">Client Project</span>
+                        </div>
+                        
+                        <p class="project-description">Built a secure journal management system allowing authenticated users to create, organize, and manage private journal entries with proper data validation and error handling.</p>
+                        
+                        <div class="project-role">
+                            <h4>My Role:</h4>
+                            <ul>
+                                <li>Developed complete backend API</li>
+                                <li>Implemented user authentication and authorization</li>
+                                <li>Designed data models for entries and categories</li>
+                                <li>Created input validation and sanitization</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">REST API</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <span class="project-link disabled">🔒 Private Repository</span>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Project 5 : Tab Master -->
+                <div class="project-card">
+                    <div class="project-image">🗂️</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Tab Master</h3>
+                            <span class="project-badge">Personal Project</span>
+                        </div>
+                        
+                        <p class="project-description">
+                            Tab Master is a JavaScript-based web application designed to help users manage and organize browser tabs efficiently. 
+                            The application allows users to create, save, and switch between tab groups, improving productivity and reducing tab clutter. 
+                            The project currently runs locally on a system and demonstrates strong understanding of JavaScript logic and DOM manipulation.
+                        </p>
+                        
+                        <div class="project-role">
+                            <h4>My Role:</h4>
+                            <ul>
+                                <li>Designed and implemented the core application logic using JavaScript</li>
+                                <li>Built the user interface with HTML and CSS</li>
+                                <li>Implemented tab grouping and management features</li>
+                                <li>Tested and debugged the application in a local environment</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">Git</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="https://github.com/GODSPE1/TabMaster" class="project-link">View Code</a>
+                            <a href="#" class="project-link">Live Demo (Local)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project: Other Projects -->
+                <div class="project-card">
+                    <div class="project-image">🗂️</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Other Projects</h3>
+                            <span class="project-badge">Personal Mini Projects</span>
+                        </div>
+                        
+                        <p class="project-description">
+                            These are other projects I have worked on.
+                        </p>
+                        
+                        
+                        <div class="tech-stack">
+                            <a href="https://github.com/GODSPE1/Django-projects/tree/main/ip_finder_in_django" class="project-link">IP Finder</a>
+                            <a href="https://github.com/Mr-Michael-dev/simple_shell" class="project-link">Simple Shell</a>
+                            <a href="https://github.com/GODSPE1/MY_LEARNING/tree/master/Javascript/flixx-app" class="project-link">Movie and TV show Tracker</a>
+                            <a href="https://github.com/GODSPE1/MY_LEARNING/tree/master/Javascript/audioPlayer" class="project-link">Mini audio player app</a>
+                            <a href="https://github.com/GODSPE1/keycodemini_project" class="project-link">keycode mini Generator</a>
+                            <a href="https://github.com/GODSPE1/MY_LEARNING/tree/master/Javascript/click-mini-project" class="project-link">simple shopping list </a>
+                        </div>
+                        
+                        
+                    </div>
+                </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills reveal">
+        <div class="container">
+            <h2>TECHNICAL SKILLS</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <ul>
+                        <li>C</li>
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>R</li>
+                        <li>Dart</li>
+                        <li>SQL</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Backend Frameworks</h3>
+                    <ul>
+                        <li>Flask</li>
+                        <li>Django</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Database & ORM</h3>
+                    <ul>
+                        <li>PostgreSQL</li>
+                        <li>SQLite</li>
+                        <li>MongoDB</li>
+                        <li>SQLAlchemy</li>
+                        <li>Django ORM</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Authentication & Security</h3>
+                    <ul>
+                        <li>JWT (JSON Web Tokens)</li>
+                        <li>Password Hashing</li>
+                        <li>Role-Based Access Control</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>API Development</h3>
+                    <ul>
+                        <li>RESTful API Design</li>
+                        <li>API Documentation</li>
+                        <li>Postman Testing</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Workflow</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Postman</li>
+                        <li>Linux/Ubuntu</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Data Tools</h3>
+                    <ul>
+                        <li>Jupyter Notebook</li>
+                        <li>JupyterLab</li>
+                        <li>Pandas</li>
+                        <li>NumPy</li>
+                        <!-- <li>Matplotlib</li> -->
+                        <li>Seaborn</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact reveal">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <p>I'm open to backend development opportunities and interesting projects.</p>
+            
+            <div class="contact-links" data-aos="fade-up" data-aos-delay="200">
+                <a href="mailto:godspy18@gmail.com" class="contact-btn email-btn">
+                    <i class="fas fa-envelope"></i> Email Me
+                </a>
+                <a href="https://linkedin.com/in/godspowernwankwo" target="_blank" class="contact-btn linkedin-btn">
+                    <i class="fab fa-linkedin"></i> Connect on LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
