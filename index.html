@@ -10,24 +10,36 @@
 </head>
 <body>
     <!-- NAVBAR -->
-  <header class="navbar" style="width:100%;">
-    <div class="container" style="max-width:none; width:100%; margin:0; padding:0 2rem; display:flex; align-items:center; justify-content:space-between;">
-      <h1 class="logo" style="margin:0;">Godspower Nwankwo</h1>
-      <nav style="display:flex; align-items:center; gap:1.5rem;">
-        <a href="#hero">Home</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <button id="theme-toggle" aria-label="Toggle Dark Mode" style="background:none; border:none; color:white; font-size:1.2rem; cursor:pointer;"><i class="fas fa-moon"></i></button>
-      </nav>
-    </div>
-  </header>
+        <header class="navbar" style="width:100%;">
+                <div class="container" style="max-width:none; width:100%; margin:0; padding:0 2rem;">
+                        <h1 class="logo" style="margin:0;">Godspower Nwankwo</h1>
+
+                        <nav class="nav-links" aria-label="Main navigation">
+                                <a href="#hero">Home</a>
+                                <a href="#projects">Projects</a>
+                                <a href="#skills">Skills</a>
+                                <a href="#about">About</a>
+                                <a href="#contact">Contact</a>
+                                <button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                        </nav>
+
+                        <button id="menu-button" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">☰</button>
+                </div>
+
+                <div id="mobile-menu" aria-label="Mobile navigation">
+                        <a href="#hero">Home</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#about">About</a>
+                        <a href="#contact">Contact</a>
+                </div>
+        </header>
 
     <!-- Hero Section -->
     <section id="hero" class="hero reveal">
         <div class="container">
-            <h1>Godspower Nwankwo (Backend Software Engineer)</h1>
+            <!-- <h1>Godspower Nwankwo</h1> -->
+            <!-- <h2>Python Backend Engineer</h2> -->
             <p>With 2 years of experience in backend development, I specialize in building scalable and efficient server-side applications. My passion lies in creating robust systems that can handle complex business logic while maintaining high performance and reliability.
 
 I thrive in collaborative environments and enjoy solving challenging problems. My experience with various databases and system architectures allows me to choose the right tools for each unique project requirement.</p>
@@ -44,14 +56,15 @@ I thrive in collaborative environments and enjoy solving challenging problems. M
         <div class="container">
             <h2>ABOUT ME</h2>
             <div class="about-content">
-                <p>I'm a backend software engineer specializing in Python-based web applications and REST APIs. I focus on building secure, maintainable systems with clean architecture and proper authentication flows.</p>
+                <p>I'm a backend software engineer specializing in Python-based web applications and REST APIs. I focus on building secure, maintainable and scalable backend systems with clean architecture and proper authentication flows, performance optimization for real-world business solutions.
+                </p>
                 
                 <p>I've worked on both collaborative open-source projects and private client applications, handling everything from API design to database modeling to deployment. I'm passionate about writing clean, testable code and solving real-world problems through backend development.</p>
                 
-                <p><strong>Currently working with:</strong> Flask, Django, PostgreSQL, JWT authentication, and RESTful API design.</p>
+                <p><strong>Currently working with:</strong> Flask, Django, PostgreSQL, JWT authentication, and RESTful API design, Javascript.</p>
             </div>
         </div>
-    </section>                        <li>R</li>
+    </section>
 
 
     <!-- Projects Section -->
@@ -80,7 +93,7 @@ I thrive in collaborative environments and enjoy solving challenging problems. M
                                 <li>Structured database models with proper relationships</li>
                             </ul>
                         </div>
-                        
+
                         <div class="tech-stack">
                             <span class="tech-badge">Python</span>
                             <span class="tech-badge">Flask</span>
