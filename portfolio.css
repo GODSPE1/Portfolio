@@ -75,6 +75,16 @@ body {
     align-items: center;
 }
 
+.logo {
+    color: #fff;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
 .navbar a {
     color: #e5e7eb;
     margin-left: 10px;
@@ -156,7 +166,9 @@ section h2 {
     text-align: center;
     color: var(--text-main);
 }
-
+#hero p{
+    text-align: justify;}
+    
 /* About Section */
 .about {
     background: var(--bg-card);
@@ -495,3 +507,91 @@ section h2 {
 .linkedin-btn:hover {
     background-color: rgba(0, 119, 181, 0.8);
 }
+
+/* Mobile Menu */
+#mobile-menu {
+    display: none;
+    flex-direction: column;
+    background: #9ba8c2;
+    padding: 15px 20px;
+}
+
+#mobile-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 0;
+}
+
+#menu-button {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(58, 56, 56, 0.5);
+    color: white;
+    padding: 0.35rem 0.6rem;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+/* Show button and hide desktop menu on small screens */
+@media (max-width: 768px) {
+    .navbar .container {
+        position: relative;
+        justify-content: center;
+        gap: 0;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    #menu-button {
+        position: absolute;
+        left: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        margin: 0;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    #menu-button {
+        display: block;
+    }
+
+    #mobile-menu.active {
+        display: flex;
+    }
+
+    .container {
+        padding: 0 16px;
+    }
+
+    section + section {
+        margin-top: 20px;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+        text-align: left;
+    }
+
+    .about-content {
+        font-size: 1.1rem;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .contact h2 {
+        font-size: 2rem;
+    }
+
+    .contact p {
+        font-size: 1.1rem;
+    }
+}
+
